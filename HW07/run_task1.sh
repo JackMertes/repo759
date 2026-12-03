@@ -3,7 +3,7 @@
 #SBATCH -p instruction
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=1
-#SBATCH --mem=4G
+#SBATCH --mem=12G
 #SBATCH --job-name=Task1
 #SBATCH --output=Task1.out
 #SBATCH --error=Task1.err
